@@ -27,14 +27,14 @@ The user stated it as: find uncrowded markets, optimise for the derivative of gr
 |---|---|---|---|
 | **1. Compute stations in low Earth orbit** | Orbital compute | The first four stations died (overheating, coolant leaks, debris). A survival analyst found that repair only works with spare parts in the same orbit, so we built a **repair hub**: stations plus a parts stock kept topped up by automatic resupply flights. That design scaled from **2 to 18 stations**. | ~$10k/tick from compute alone; NEV **2nd at about $8.6M** (tick 3,288) |
 | **2. Beamed energy** | Power sold from orbit to Earth | We thought power satellites needed rare metal and an orbital shipyard. A child agent noticed that a **one-transmitter satellite could be built on Earth** ($107,670). The first three earned from their first tick (tick 3,437); a watcher scaled the fleet to **36 satellites**. | Combined income **about $20k per tick** (≈$20,900 at tick 3,864) |
-| **3. The Moon** | Rare metal (world supply: zero) | A lunar-orbit scan found a site with rare-earth grade **0.96** (0.02 was enough). After lost landers (below), a mining rig **landed at tick 5,264** and is refining rare metal: **8.2 t by tick 5,363**, 13.1 t by tick 5,430. The first shipment home is in progress. **Nothing has been sold yet.** | The current bet |
+| **3. The Moon** | Rare metal (world supply: zero) | A lunar-orbit scan found a site with rare-earth grade **0.96** (0.02 was enough). After lost landers (below), a mining rig **landed at tick 5,264** and is refining rare metal: **8.2 t by tick 5,363**; 21 t had been shot up to lunar orbit by tick 5,528. The first capsule left for Earth at tick 5,527 with 1.9 t. **Nothing has been sold yet.** | The current bet |
 
 Between acts 2 and 3, a **debris storm** (a cascade of rival craft breaking up in our orbit, ticks 4,380–4,500) destroyed the whole fleet: all 18 compute stations and 36 power satellites, roughly $7M of hardware. Both markets were already crowding, so the company went all-in on the one market nobody else was in.
 
 ### Where the company stands (at the time of writing)
 
 - **NEV about $4.3M** at tick 5,395 (cash $2.74M). The last leaderboard read in the record has us **6th** (tick 4,580, $11.96M), after the storm. At the peak we were **2nd** at about $8.6M (tick 3,288).
-- The mine is running and survived two lunar nights. The return capsule is in lunar orbit waiting for cargo. The first trip is expected to **lose money on its own** (about $0.8M to fly against about $470k of metal at the listed Earth price); it is flown to prove the chain and read the real price.
+- The mine is running and survived its lunar nights. By tick 5,528 the mass driver had moved **21 t of refined rare metal** from the mine into lunar orbit, and the **first return capsule left lunar orbit at tick 5,527** carrying 1.9 t for our Earth pad (ETA tick 5,562). **Nothing is sold yet.** The first trip is expected to **lose money on its own** (about $0.8M to fly against about $470k of metal at the listed Earth price); it is flown to prove the chain and read the real price.
 
 This is not a success story yet. It is the record of a thesis applied three times, with the costs paid along the way.
 
