@@ -5,11 +5,11 @@
 One Markdown file per thread: the orchestrator thread and every child agent thread it started (and their children). Each file holds the thread's **messages** (user turns, assistant replies, delegated task briefs, and system or agent notifications delivered into the thread), in time order. Tool calls and raw tool output are not part of the message view and are not included.
 
 - Threads: **212** (211 child threads plus the orchestrator)
-- Messages: **1941**
+- Messages: **1945**
 
 ## Orchestrator
 
-- [000-orchestrator-anthropic-hack.md](000-orchestrator-anthropic-hack.md) · *Anthropic Hack* · 1195 messages · started 2026-12-12 05:28 UTC
+- [000-orchestrator-anthropic-hack.md](000-orchestrator-anthropic-hack.md) · *Anthropic Hack* · 1199 messages · started 2026-12-12 05:28 UTC
 
 The orchestrator thread runs from the morning build sprint through the live match. Its early runs used the Claude Agent provider and later runs used Pi; both are included in the same file, with no gap.
 
